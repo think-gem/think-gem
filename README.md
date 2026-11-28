@@ -1,8 +1,6 @@
 
 <div align="center">
 
-<img src="https://github.com/think-gem.png?size=200" width="150" alt="thinkgem 的头像" />
-
 # ThinkGem
 
 **JeeSite 快速开发平台创始人 · 全栈架构师 · 开源贡献者**
@@ -27,8 +25,6 @@ JeeSite 快速开发平台创始人，全栈架构师。技术视野横跨后端
 
 <a id="projects"></a>
 ## 核心项目
-
-均位于组织 [thinkgem](https://github.com/thinkgem) 下，Star / Fork 为实时徽章：
 
 | 项目 | 方向 | 语言 | GitHub | Gitee |
 | --- | --- | --- | :---: | :---: |
